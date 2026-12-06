@@ -88,7 +88,7 @@ export default function Home() {
 
             <section className="tappa t-paese" data-tappa="1" aria-label="Ogni paese">
               <div className="in-basso">
-                <p className="entra intro">Più di 180 nazioni, ognuna con le sue notizie. Scorri e fai un giro con noi.</p>
+                <p className="entra intro">Più di 170 nazioni, ognuna con le sue notizie. Scorri e fai un giro con noi.</p>
               </div>
             </section>
 
