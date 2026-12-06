@@ -7,7 +7,7 @@ import CookieBanner, { initConsentMode } from './components/marketing/CookieBann
 initConsentMode();
 
 // Code splitting: every route loads its own chunk
-const GlobeLanding = lazy(() => import('./components/marketing/GlobeLanding'));
+const Home = lazy(() => import('./home/Home'));
 const AuthPage = lazy(() => import('./components/auth/AuthPage'));
 const Dashboard = lazy(() => import('./components/dashboard/Dashboard'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
@@ -36,8 +36,7 @@ export default function App() {
     <BrowserRouter>
       <Suspense fallback={<Spinner />}>
         <Routes>
-          <Route path="/" element={<GlobeLanding />} />
-          <Route path="/globe-test" element={<GlobeLanding />} />
+          <Route path="/" element={<Home />} />
           <Route path="/login" element={<AuthPage />} />
           <Route path="/app" element={<PrivateRoute><Dashboard /></PrivateRoute>} />
           <Route path="/news/:countryId" element={<PublicNewsHub />} />
