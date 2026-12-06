@@ -67,7 +67,7 @@ export function avvia(radice, dati, opz = {}) {
     }
     if (i === SCHERMO) return { x: dove.x, y: dove.y, z: 0, s: dove.s, lat: 6, lon: 18 }
     // scegli tu
-    return mob ? { x: 0, y: .44 * hh, z: 0, s: Math.min(hw * .74, hh * .44), lat: vista.lat, lon: vista.lon } : { x: .36 * hw, y: -.03, z: 0, s: Math.min(1.12, hw * .5), lat: vista.lat, lon: vista.lon }
+    return mob ? { x: 0, y: .44 * hh, z: 0, s: Math.min(hw * .74, hh * .44), lat: vista.lat, lon: vista.lon } : { x: .31 * hw, y: -.03, z: 0, s: Math.min(1.08, hw * .46), lat: vista.lat, lon: vista.lon }
   }
   // il globo nella schermata dell'app: misuro dove sta l'immagine (senza le sue trasformazioni)
   function misuraSchermo() {
